@@ -1,4 +1,4 @@
-Welcome to the Supercollider3_tutorials_code wiki!
+Welcome to the Supercollider3_tutorials_code wiki! At first this wiki will be very crude, and if this message is still here I'm fully aware of how crap it is.
 
 ```supercollider
 
