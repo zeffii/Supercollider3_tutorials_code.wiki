@@ -14,6 +14,11 @@ SynthDef.new(\playbuf_test, {
 )
 
 Synth.new(\playbuf_test, [\buf, ~b0.bufnum]);
+```
+
+**Loading a directory of samples into indices**
+
+```sc
 
 
 ```
