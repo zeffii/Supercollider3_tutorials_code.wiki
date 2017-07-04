@@ -1,6 +1,6 @@
 **Loading a single sample**
 
-```sc
+```supercollider
 ~b0 = Buffer.read(s, "C:/Users/zeffi/Downloads/samples/breakbeats/bbs4.wav");
 ~b0.play;
 (
